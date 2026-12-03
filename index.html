@@ -902,21 +902,21 @@
               <p class="project-card-desc">
                 The Consilience, the graded hypothesis engine. Research infrastructure for the slowest step in science: the moment before the experiment, when a structural correspondence between fields is recognised but not yet formalised. Shannon's information theory and the genetic code waited twenty years for one mind to notice they shared a formal structure; that delay is the pattern across the history of discovery, and it has no tooling. The Consilience finds structural correspondences across disciplines, vocabularies, and bodies of knowledge, and grades them honestly. It generates and grades hypotheses; it never claims to verify them.
 
-                <br><br>The core design decision, and the reason the project exists in its current form: judgment is never an LLM. I built the first version on embedding similarity, watched it produce beautiful connections with no mechanism for rejecting false ones, and killed it. The rebuilt engine reduces claims to typed relational graphs against a versioned ontology and adjudicates correspondence deterministically, by typed subgraph isomorphism. Every verdict lands on a four rung grading ladder: formal isomorphism, partial mapping, generative analogy, or thematic resonance, with the last rung quarantined. The grader is tested against deliberately constructed false correspondences before anything ships, and a human oracle gates every authorship decision. Nothing ungraded reaches the public. The engine is one instrument with configurable corpora and lenses per domain; the first test domains are consciousness science and physics.
+                <br><br>The core design decision, and the reason the project exists in its current form: judgment is never an LLM. I built the first version on embedding similarity, watched it produce beautiful connections with no mechanism for rejecting false ones, and killed it. The rebuilt engine extracts typed claims and lets a deterministic rule-based judge grade each correspondence, so model opinion never decides a verdict. Every verdict carries a grade with a stated ceiling on what it licenses, and the strongest grades are held to the highest bar. A human approves every authorship decision, and nothing ungraded reaches the public. The method and code are available to reviewers and collaborators on request. The engine is one instrument with configurable corpora and lenses per domain; the first test domains are consciousness science and physics.
 
                 <br><br>Open, permanently nonprofit, fiscally sponsored by a 501(c)(3). Essays and research at theconsilience.io.
               </p>
               <div class="project-card-stack">
-                <span class="stack-tag">Typed subgraph isomorphism (VF2)</span>
-                <span class="stack-tag">Deterministic non LLM judge</span>
-                <span class="stack-tag">Four rung grading ladder</span>
-                <span class="stack-tag">Ontology versioned structural signatures</span>
-                <span class="stack-tag">Calibration set with planted fakes</span>
-                <span class="stack-tag">Golden extraction harness</span>
-                <span class="stack-tag">Epistemic demarcation labels</span>
-                <span class="stack-tag">Human oracle gates</span>
+                <span class="stack-tag">Typed claims</span>
+                <span class="stack-tag">Deterministic non-LLM judge</span>
+                <span class="stack-tag">Graded verdicts with stated ceilings</span>
+                <span class="stack-tag">Versioned, reproducible verdicts</span>
+                <span class="stack-tag">Tested before release</span>
+                <span class="stack-tag">Epistemic demarcation</span>
+                <span class="stack-tag">Human approval gates</span>
                 <span class="stack-tag">Configurable corpus and lens per domain</span>
                 <span class="stack-tag">Grounded or silent generation</span>
+                <span class="stack-tag">Method and code on request</span>
               </div>
               <p style="margin-top: 0.85rem; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--teal); letter-spacing: 0.04em;">theconsilience.io →</p>
             </a>
@@ -979,7 +979,7 @@
         <div class="s-panel-inner">
           <p class="section-label">AI architecture and research</p>
           <div class="chips">
-            <span class="chip">Isomorphism vs similarity: why structural correspondence is the right relation for cross-domain retrieval, why embedding systems fail by construction, and how a deterministic typed graph judge replaces model opinion at the point of judgment</span>
+            <span class="chip">Isomorphism vs similarity: why structural correspondence is the right relation for cross-domain retrieval, why embedding systems fail by construction, and how a deterministic rule-based judge replaces model opinion at the point of judgment</span>
             <span class="chip">Verifier-centric system design: harness-over-training pattern; stock model + formal verifier outperforms bespoke trained model (LEAP, AlphaProof)</span>
             <span class="chip">Structure-mapping theory (Gentner, Forbus): analogical correspondence scored by systematicity as the principled filter against false cross-domain connections</span>
             <span class="chip">Causal representation learning (Schölkopf): recovering invariant latent structure across environments; identifiability conditions</span>
@@ -988,18 +988,18 @@
             <span class="chip">Neurosymbolic AI (Marcus): structured claim extraction as the keystone for structural correspondence detection</span>
             <span class="chip">Scientist AI and GFlowNets (Bengio): generator-estimator split; synthesis as posterior over hypotheses not point estimate</span>
             <span class="chip">Thousand Brains (Hawkins): multi-voter confidence across independent models; dissent as signal</span>
-            <span class="chip">Evaluation as architecture: planted fake negative controls, golden extraction sets frozen in CI, decidability verdicts against adversarial collaboration experiments (COGITATE, INTREPID), and the Newman problem as the formal failure mode any structure matching system must solve</span>
-            <span class="chip">Epistemic demarcation: four label taxonomy (falsifiable, metaphysical, unsupported, contested) separating a research lens from an agnostic judge, so a worldview can shape questions without touching verdicts</span>
+            <span class="chip">Evaluation as architecture: adversarial stress tests and frozen, version-controlled evaluation in CI, decidability verdicts checked against adversarial-collaboration experiments (COGITATE, INTREPID), and the Newman problem as the formal failure mode any structure-matching system must solve</span>
+            <span class="chip">Epistemic demarcation: a label taxonomy separating a research lens from an agnostic judge, so a worldview can shape questions without touching verdicts</span>
           </div>
 
           <p class="section-label">How I build with AI</p>
           <div class="chips">
             <span class="chip">LangGraph: multi-agent orchestration, stateful workflow graphs, human-in-the-loop interrupts, parallel node execution</span>
-            <span class="chip">Deterministic structural judgment: typed relational graph extraction against a versioned ontology, subgraph isomorphism matching (VF2, networkx), grading ladder verdicts with veto rules</span>
-            <span class="chip">Retrieval that survives vocabulary walls: structural signatures in a controlled vocabulary embedded instead of raw text, so near-structure far-vocabulary pairs become findable; hybrid BM25 plus dense retrieval where lexical search is the right tool</span>
-            <span class="chip">Evaluation infrastructure: calibration sets with planted fakes, golden extraction harnesses run in CI on every prompt or ontology change, answer-key diffs against published experimental results, RAGAS and benchmark design</span>
-            <span class="chip">Grounded or silent generation: every output cited from ingested sources only, gaps surfaced rather than filled, claim-level grounding checks by a second cheaper model</span>
-            <span class="chip">Knowledge graphs: typed entities and relations with provenance required at the schema level, multi-hop traversal, ontology versioning with changelogs</span>
+            <span class="chip">Deterministic structural judgment: typed claim extraction, typed structural matching, and graded verdicts, with model opinion kept out of the decision</span>
+            <span class="chip">Retrieval that survives vocabulary walls: matching on shared structure, so that pairs which share structure but not words become findable</span>
+            <span class="chip">Evaluation infrastructure: automated evaluation in CI on every change, checks against published experimental results, RAGAS and benchmark design</span>
+            <span class="chip">Grounded or silent generation: every output cited from ingested sources only, and gaps surfaced plainly</span>
+            <span class="chip">Knowledge graphs: typed entities and relations with required provenance, multi-hop traversal, and versioning with changelogs</span>
             <span class="chip">Production stack: FastAPI, PostgreSQL with pgvector, Alembic, Supabase, Railway, Netlify, Claude Sonnet and Haiku, live external research APIs (ConTraSt)</span>
             <span class="chip">Rapid prototyping: vague problem statement to production-grade multi-agent prototype in a day</span>
           </div>
